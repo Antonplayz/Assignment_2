@@ -1,0 +1,112 @@
+/*
+File: style.css
+GUI Assignment: Pacific Trails Resort
+Antonio Hbaiter, University of Massachusetts Lowell Computer Science, antonio_hbaiter@student.uml.edu
+Copyright (c) 2025 by Antonio. All rights reserved. May be freely copied or excerpted for educational purposes with credit to the author.
+created by AH on 9/19/2025
+*/
+
+body {
+	background-image: url('ptrbackground.jpg');
+  	background-color: #00569f;
+	color: #666666;
+	font-family: Arial, Helvetica, sans-serif;
+
+}
+
+nav ul {
+	list-style-type:none;
+	font-size: 1.2em;
+}
+
+nav a:visited {
+	color: #344873;
+	text-decoration: none;
+	font-weight:bolder;
+}
+
+nav a:hover {
+	color: #FFFFFF;
+	text-decoration:none;
+	font-weight:bolder;
+}
+
+nav a:active,nav a:link {
+	color:#000033;
+	text-decoration:none;
+	font-weight:bolder;
+}
+
+nav {
+	float:left;
+	background-color:#91C9E3;
+	grid-area: nav;
+}
+
+h2 {
+	color: #3399CC;
+}
+h1,
+h2 {
+	font-family: Georgia, "Times New Roman", serif;
+}
+#contact {
+	font-size: 90%;
+}
+dt {
+	color: #000033;
+}
+
+#content {
+	height:auto;
+	grid-area: content;
+}
+#wrapper {
+	display: grid;
+  	grid-template-columns: 180px 1fr;
+	width:80%;
+	min-width:600px;
+	margin: 0 auto;
+	grid-template-areas:
+	"header header"
+    "nav content"
+    "nav footer";
+}
+
+#content, footer {
+	background-color:whitesmoke;
+	padding-left:2%;
+}
+
+#content ul {
+	list-style-image:url(marker.gif);
+	list-style-position:inside;
+}
+
+#content img {
+	margin-right:2%;
+	float:left;
+}
+footer {
+	font-family: Georgia, "Times New Roman", serif;
+	height:auto;
+	padding-bottom:5px;
+	grid-area: footer;
+}
+
+.resort {
+	color:#627ca5;
+	font-weight:bold;
+}
+
+header {
+	background-image:url(sunset.jpg);
+	background-position: right center;
+	background-repeat:no-repeat;
+	color:white;
+	background-color:#030035;
+	grid-area: header;
+	height:auto;
+	padding-left:2%;
+}
+
